@@ -1,8 +1,8 @@
 {
   "collection": "Sunan Abu Dawud",
   "languages": ["ar", "en", "fr"],
-  "version": 2,
-  "last_updated": "2026-11-28T09:06:07Z",
+  "version": 3,
+  "last_updated": "2026-11-30T16:19:24Z",
   "hadiths_count": 5274,
   "last_hadith_number": 5274,
   "resources": {
